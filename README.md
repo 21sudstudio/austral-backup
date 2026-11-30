@@ -50,6 +50,10 @@ Get the latest version on the [releases page](https://github.com/21sudstudio/aus
 
 Each release has a `SHA256SUMS.txt` to check your download.
 
+## Licence
+
+Free to use and to share unchanged, provided as is, without warranty: see [LICENSE](LICENSE).
+
 ---
 
 <p align="center">
