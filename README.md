@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://21sudstudio.github.io/backup/"><b>🌐 Website</b></a> ·
+  <a href="https://21sudstudio.com/backup/"><b>🌐 Website</b></a> ·
   <a href="https://github.com/21sudstudio/austral-backup/releases/latest"><b>⬇️ Download</b></a>
 </p>
 
